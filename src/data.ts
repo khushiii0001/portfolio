@@ -91,7 +91,7 @@ export const portfolioData = {
     {
       company: "NCRTC",
       role: "Software Engineer Intern",
-      duration: "2023 - Present",
+      duration: "2025 - 2026",
       description: "Core Systems Optimization",
       highlights: [
         "Achieved 2x performance improvement in core systems",
@@ -103,7 +103,7 @@ export const portfolioData = {
     {
       company: "FnF Co-Living",
       role: "Full Stack Developer",
-      duration: "2022 - 2023",
+      duration: "2025",
       description: "Platform Development & Scaling",
       highlights: [
         "Developed and managed a platform with 500+ active listings",
