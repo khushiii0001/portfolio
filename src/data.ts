@@ -1,16 +1,45 @@
+type HeroBioSegment = { text: string; bold?: boolean; accent?: boolean };
+
 export const portfolioData = {
   basics: {
     name: "Sarthak Sharma",
     title: "AI Engineer",
-    email: "skatwork7@gmail.com",
-    phone: "",
+    /** Short line under the glowing title (reference-style). */
+    tagline: "Enthusiastic builder shipping AI systems, full-stack apps, and on-chain products.",
+    email: "sarthak.dev67@gmail.com",
+    phone: "9650306378",
+    /** Square headshot in `public/` (served at site root). */
+    avatarSrc: "/profile.jpeg",
+    /** PDF or Drive link; empty hides the Resume button. */
+    resumeUrl: "/Sarthak_AI_Ml.pdf",
     links: {
-      github: "https://github.com/sarthaksharma",
-      linkedin: "https://linkedin.com/in/sarthaksharma"
+      github: "https://github.com/23f3004414",
+      linkedin: "https://www.linkedin.com/in/sarthak-sharma-3511731a7/"
     },
     summary: "Architecting high-performance AI systems and scalable infrastructure. Specializing in multimodal LLMs, real-time data pipelines, and intelligent agents that solve complex engineering challenges at scale.",
     exploring: "Currently exploring: Agentic AI systems, Multimodal LLM optimizations, and high-frequency real-time data pipelines.",
-    stats: ["4 Roles", "5 Projects", "2+ Years"]
+    stats: ["4 Roles", "6 Projects", "2+ Years"],
+    /** Two paragraphs; use `bold` / `accent` (cyan) on key phrases like the reference. */
+    heroBio: [
+      [
+        { text: "I build " },
+        { text: "full-stack and AI-driven software", bold: true },
+        {
+          text: "from multimodal content platforms (QALA) and real-time data systems to healthcare apps and "
+        },
+        { text: "Web3 protocols", bold: true },
+        { text: " on Polygon and Algorand." }
+      ],
+      [
+        { text: "Focused on " },
+        { text: "performance, reliability, and clear system design", bold: true },
+        { text: "; recent work includes sub-second pipelines, 100+ concurrent API flows, and production deploys on " },
+        { text: "Vercel", accent: true },
+        { text: " and " },
+        { text: "AWS", accent: true },
+        { text: "." }
+      ]
+    ] as HeroBioSegment[][]
   },
   aboutStats: [
     { label: "OPEN SOURCE PRs", value: "10+", icon: "🚀" },
@@ -29,6 +58,34 @@ export const portfolioData = {
     "GENERATIVE AI & AGENTS": ["LLMs / Gemini 2.0 Flash", "Agentic RAG / LangChain", "Vector DBs (FAISS)", "Prompt Eng. / Optimization", "Computer Vision / NLP"],
     "FULL-STACK ENGINEERING": ["Node.js / Express", "Python / FastAPI", "React / Next.js", "TypeScript", "WebSockets / Real-time"],
     "CLOUD & DEVOPS": ["AWS / GCP", "Docker / Containerization", "Git / CI/CD Pipelines", "PostgreSQL / MongoDB", "Redis / Data Pipelines"]
+  },
+  /** Icon grid uses Simple Icons CDN: https://simpleicons.org — `slug` must match their slug. */
+  skillShowcase: {
+    title: "My Skills",
+    subtitle: "The bread and butter of my work",
+    icons: [
+      { label: "TypeScript", slug: "typescript" },
+      { label: "JavaScript", slug: "javascript" },
+      { label: "Python", slug: "python" },
+      { label: "React", slug: "react" },
+      { label: "Next.js", slug: "nextdotjs" },
+      { label: "Node.js", slug: "nodedotjs" },
+      { label: "FastAPI", slug: "fastapi" },
+      { label: "MongoDB", slug: "mongodb" },
+      { label: "PostgreSQL", slug: "postgresql" },
+      { label: "Firebase", slug: "firebase" },
+      { label: "Tailwind CSS", slug: "tailwindcss" },
+      { label: "HTML5", slug: "html5" },
+      { label: "CSS3", slug: "css3" },
+      { label: "Docker", slug: "docker" },
+      { label: "AWS", slug: "amazonaws" },
+      { label: "Git", slug: "git" },
+      { label: "GitHub", slug: "github" },
+      { label: "Solidity", slug: "solidity" },
+      { label: "Polygon", slug: "polygon" },
+      { label: "Algorand", slug: "algorand" },
+      { label: "Vercel", slug: "vercel" }
+    ]
   },
   experience: [
     {
@@ -55,69 +112,144 @@ export const portfolioData = {
       impact: "Scaled platform capacity and improved database query performance by 35%."
     }
   ],
+  projectsSection: {
+    title: "Featured Works",
+    subtitle: "Showcasing innovation and expertise across AI, full-stack, and Web3."
+  },
+  /** Projects with `links.live` show an embedded iframe; otherwise `previewImage` or the stat fallback. */
   projects: [
     {
-      name: "QALA Multimodal Platform",
-      url: "https://github.com/sarthaksharma/qala",
-      description: "A high-performance platform leveraging Gemini 2.0 Flash for multimodal processing, achieving a 900x speed improvement.",
-      tags: ["Production", "LLMs", "Real-time"],
+      name: "QALA",
+      urlBar: "artisian.vercel.app",
+      previewImage: "",
+      summary:
+        "Full-stack AI platform that turns product images and metadata into descriptions, pricing insights, and marketing content—built for real-time, high-volume content workflows.",
+      description:
+        "QALA automates end-to-end product content generation so teams are not stuck in manual copywriting. The system ingests multimodal inputs through dynamic React forms, runs a modular FastAPI pipeline with async request handling for concurrency, and returns structured outputs to the UI in real time. Engineering focus: cutting pipeline latency from roughly 45 minutes to under 3 seconds (~900x), supporting 100+ concurrent requests, and keeping the architecture API-driven and easy to extend.",
+      tags: ["AI", "Full Stack", "FastAPI", "Production"],
       stats: [
         { label: "LATENCY", value: "<3s", icon: "⚡" },
-        { label: "CONCURRENT REQS", value: "100+", icon: "👥" },
-        { label: "SPEEDUP", value: "900x", icon: "🚀" },
-        { label: "AI MODEL", value: "Gemini 2.0", icon: "🤖" }
+        { label: "SPEEDUP", value: "~900x", icon: "🚀" },
+        { label: "CONCURRENT", value: "100+", icon: "👥" },
+        { label: "DATA STORE", value: "MongoDB", icon: "🗄️" }
       ],
-      tech: ["Gemini 2.0 Flash", "Node.js", "React", "WebSockets"],
-      links: { live: "#", code: "#" }
+      tech: ["React.js", "FastAPI", "MongoDB", "AWS"],
+      links: {
+        live: "https://artisian.vercel.app/"
+      }
     },
     {
-      name: "AI Customer Support Agent",
-      url: "https://github.com/sarthaksharma/ai-support",
-      description: "An intelligent support agent utilizing Retrieval-Augmented Generation for accurate responses with <5% hallucination rate.",
-      tags: ["AI", "RAG", "NLP"],
+      name: "Resilient Aid",
+      urlBar: "resilient-aid.vercel.app",
+      previewImage: "",
+      summary:
+        "Decentralized aid distribution on Polygon: transparent fund flows, smart-contract validation, and fraud-resistant allocation (including voucher-style flows for weaker connectivity).",
+      description:
+        "Resilient Aid uses Solidity smart contracts and an integration layer to track and validate aid disbursements on-chain. The design targets security (e.g., double-spend prevention), reliability across transaction lifecycles, and operational transparency. Simulated and test flows demonstrated handling on the order of $50K+ in transaction volume while keeping integrity guarantees explicit in contract logic.",
+      tags: ["Web3", "Solidity", "Polygon", "Security"],
       stats: [
-        { label: "DOCUMENT CHUNKS", value: "10,000+", icon: "📚" },
-        { label: "HALLUCINATION", value: "<5%", icon: "🎯" },
-        { label: "ARCHITECTURE", value: "RAG", icon: "🧠" },
-        { label: "VECTOR DB", value: "FAISS", icon: "🗄️" }
+        { label: "VOLUME (SIM.)", value: "$50K+", icon: "💰" },
+        { label: "NETWORK", value: "Polygon", icon: "⛓️" },
+        { label: "FOCUS", value: "Anti-fraud", icon: "🔒" },
+        { label: "UI", value: "Next.js", icon: "▲" }
       ],
-      tech: ["LangChain", "FAISS", "Python", "FastAPI"],
-      links: { live: "#", code: "#" }
+      tech: ["Polygon", "Solidity", "Next.js", "Web3.js"],
+      links: {
+        live: "https://resilient-aid.vercel.app/"
+      }
     },
     {
-      name: "Real-Time Stock System",
-      url: "https://github.com/sarthaksharma/stock-system",
-      description: "A robust system for processing high-frequency financial data reliably and efficiently.",
-      tags: ["Data Pipeline", "High Throughput"],
+      name: "VeriDegree",
+      urlBar: "veri-degree.vercel.app",
+      previewImage: "",
+      summary:
+        "Decentralized academic credentials on Algorand: institutions mint non-transferable soulbound-style assets, students prove qualifications with zero-knowledge proofs, and verifiers get instant checks without exposing full transcripts.",
+      description:
+        "VeriDegree is framed as a protocol for academic trust—not a generic blockchain demo. Universities validate degree data and mint secure smart assets; students claim credentials and generate ZK-proofs for selective disclosure; recruiters verify via QR or hash in seconds. The stack emphasizes tamper resistance, privacy-preserving verification, and a gasless-style experience where institutions cover costs for a smoother Web2.5 UX.",
+      tags: ["Web3", "Algorand", "Zero-knowledge", "Credentials"],
+      stats: [
+        { label: "CREDENTIALS", value: "SBT-style", icon: "🎓" },
+        { label: "NETWORK", value: "Algorand", icon: "⛓️" },
+        { label: "PRIVACY", value: "ZK proofs", icon: "🔐" },
+        { label: "UX", value: "Gasless path", icon: "⚡" }
+      ],
+      tech: ["Algorand", "Smart assets / SBTs", "Zero-knowledge proofs", "React", "Node.js"],
+      links: {
+        live: "https://veri-degree.vercel.app/"
+      }
+    },
+    {
+      name: "Real-Time Stock Arbitrage System",
+      urlBar: "huggingface.co/spaces/shreydotcom/arbitrage",
+      previewImage: "",
+      summary:
+        "Backend-heavy system that ingests live market streams, processes high-throughput exchange data, and surfaces arbitrage signals with sub-second latency.",
+      description:
+        "Built as a Node.js and Python hybrid with an event-driven design, this project connects to multiple exchange feeds and runs a continuous ingestion → processing → signal-detection loop. Challenges included sustaining 10,000+ events per minute, minimizing delay in signal generation, and keeping the pipeline reliable under streaming load. REST and WebSocket-style ingestion patterns feed a processing engine tuned for low latency and scalable throughput.",
+      tags: ["Real-time", "FinTech", "Data pipelines"],
       stats: [
         { label: "EVENTS/MIN", value: "10,000+", icon: "📈" },
-        { label: "LATENCY", value: "Sub-sec", icon: "⚡" },
-        { label: "RELIABILITY", value: "99.9%", icon: "🛡️" },
-        { label: "TYPE", value: "Real-time", icon: "⏱️" }
+        { label: "LATENCY", value: "Sub-second", icon: "⚡" },
+        { label: "EXCHANGES", value: "5+", icon: "🏦" },
+        { label: "STACK", value: "Node + Python", icon: "🧩" }
       ],
-      tech: ["Node.js", "Redis", "WebSockets", "PostgreSQL"],
-      links: { live: "#", code: "#" }
+      tech: ["Node.js", "Python", "MongoDB", "WebSockets"],
+      links: {
+        live: "https://huggingface.co/spaces/shreydotcom/arbitrage"
+      }
     },
     {
-      name: "Resilient Aid Protocol",
-      url: "https://github.com/sarthaksharma/aid-protocol",
-      description: "A secure and transparent protocol for distributing aid using smart contracts on the Polygon network.",
-      tags: ["Web3", "Smart Contracts", "Security"],
+      name: "LuxEstate",
+      urlBar: "luxestatee.netlify.app",
+      previewImage: "",
+      summary:
+        "Full-stack real estate platform for property listings, advanced search and filtering, and responsive browsing—with auth-backed listing management.",
+      description:
+        "LuxEstate pairs a responsive React front end with Node.js and Express REST APIs and MongoDB for persistence. The focus was fast filtering over growing listing data (indexed queries and tuned API paths), consistent sub-100ms-style responsiveness goals at the API layer (reported ~40% improvement through query and backend optimization), and a polished mobile-first UI for search and detail views.",
+      tags: ["Full Stack", "Real estate", "MongoDB"],
       stats: [
-        { label: "TRANSACTIONS", value: "$50K+", icon: "💰" },
-        { label: "NETWORK", value: "Polygon", icon: "🔗" },
-        { label: "SECURITY", value: "Custom Logic", icon: "🔒" },
-        { label: "TYPE", value: "DeFi", icon: "🏦" }
+        { label: "API PERF", value: "~+40%", icon: "📊" },
+        { label: "STACK", value: "MERN-style", icon: "🧱" },
+        { label: "HOSTING", value: "Netlify + AWS", icon: "☁️" },
+        { label: "UX", value: "Responsive", icon: "📱" }
       ],
-      tech: ["Polygon", "Solidity", "React", "Web3.js"],
-      links: { live: "#", code: "#" }
+      tech: ["React.js", "Node.js", "Express.js", "MongoDB", "AWS"],
+      links: {
+        live: "https://luxestatee.netlify.app/"
+      }
+    },
+    {
+      name: "HealthVerse",
+      urlBar: "github.com/23f3004414/HealthVerse",
+      previewImage: "",
+      summary:
+        "Healthcare web app for appointment booking and dashboards, combining FastAPI services with Firebase for real-time sync across clients.",
+      description:
+        "HealthVerse coordinates user actions through REST APIs while Firestore keeps dashboards and booking state in sync in near real time. The work centered on efficient API design, clean separation between React UI and backend workflows, and trustworthy real-time updates without sacrificing consistency when mixing REST and live database listeners.",
+      tags: ["Healthcare", "Real-time", "FastAPI"],
+      stats: [
+        { label: "SYNC", value: "Firestore", icon: "🔔" },
+        { label: "API", value: "FastAPI", icon: "⚙️" },
+        { label: "FRONTEND", value: "React", icon: "⚛️" },
+        { label: "FOCUS", value: "Bookings", icon: "📅" }
+      ],
+      tech: ["React.js", "FastAPI", "Firebase"],
+      links: {
+        code: "https://github.com/23f3004414/HealthVerse"
+      }
     }
   ],
   education: [
     {
-      institution: "University",
-      degree: "B.Tech - Computer Science",
-      duration: "2020 - 2024",
+      institution: "Delhi Skill and Entrepreneurship University",
+      degree: "B.Tech — Computer Science",
+      duration: "2023 - 2027",
+      icon: "🎓"
+    },
+    {
+      institution: "Indian Institute of Technology Madras",
+      degree: "BS — Data Science",
+      duration: "",
       icon: "🎓"
     },
     {

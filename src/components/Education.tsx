@@ -22,7 +22,9 @@ export function Education() {
               <div>
                 <h3 className="text-xl font-bold mb-1">{item.degree}</h3>
                 <p className="text-blue-400 font-medium mb-2">{item.institution}</p>
-                <p className="text-sm font-mono text-secondary">{item.duration}</p>
+                {item.duration ? (
+                  <p className="text-sm font-mono text-secondary">{item.duration}</p>
+                ) : null}
               </div>
             </motion.div>
           ))}
