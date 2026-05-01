@@ -119,6 +119,26 @@ export const portfolioData = {
   /** Projects with `links.live` show an embedded iframe; otherwise `previewImage` or the stat fallback. */
   projects: [
     {
+      name: "RETAIN AI",
+      urlBar: "retain-ai-eight.vercel.app",
+      previewImage: "",
+      summary:
+        "Production-oriented MVP for salons and barbershops: recover missed-call leads, answer FAQs by text, send booking links, and alert owners on hot leads.",
+      description:
+        "A multi-tenant SaaS application designed to manage inbound SMS, missed-call text-backs, and AI-driven FAQ responses using Gemini. Features include custom routing via Twilio, dynamic tool selection for booking and owner alerts, comprehensive conversation logging, and a dedicated dashboard for analytics and lead pipeline management.",
+      tags: ["SaaS", "AI", "Next.js", "Supabase"],
+      stats: [
+        { label: "ROUTING", value: "Twilio", icon: "📞" },
+        { label: "AI", value: "Gemini", icon: "🧠" },
+        { label: "DB", value: "Supabase", icon: "🗄️" },
+        { label: "UI", value: "Next.js", icon: "▲" }
+      ],
+      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Twilio", "Gemini AI"],
+      links: {
+        live: "https://retain-ai-eight.vercel.app/"
+      }
+    },
+    {
       name: "QALA",
       urlBar: "artisian.vercel.app",
       previewImage: "",
