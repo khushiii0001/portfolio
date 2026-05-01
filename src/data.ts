@@ -119,26 +119,6 @@ export const portfolioData = {
   /** Projects with `links.live` show an embedded iframe; otherwise `previewImage` or the stat fallback. */
   projects: [
     {
-      name: "LearnForge",
-      urlBar: "learnforge-wine.vercel.app",
-      previewImage: "",
-      summary:
-        "AI-powered educational application built for creating, managing, and taking interactive quizzes and flashcards generated from user-uploaded study materials.",
-      description:
-        "LearnForge acts as an automated tutor that solves the 'blank page problem' for students by instantly converting raw, messy study materials (PDFs, images, docs) into structured study sets. Built with Next.js and Supabase, it leverages OpenAI and Gemini to process documents, extract context, and generate highly interactive quizzes and flashcards, all wrapped in a polished Tailwind and Radix UI frontend.",
-      tags: ["AI", "EdTech", "Next.js", "Full Stack"],
-      stats: [
-        { label: "AI ENGINE", value: "OpenAI + Gemini", icon: "🧠" },
-        { label: "UI", value: "Radix UI", icon: "✨" },
-        { label: "DB & AUTH", value: "Supabase", icon: "🗄️" },
-        { label: "FRAMEWORK", value: "Next.js", icon: "▲" }
-      ],
-      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "OpenAI", "Gemini", "Radix UI"],
-      links: {
-        live: "https://learnforge-wine.vercel.app/"
-      }
-    },
-    {
       name: "RETAIN AI",
       urlBar: "retain-ai-eight.vercel.app",
       previewImage: "",
@@ -156,6 +136,26 @@ export const portfolioData = {
       tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Twilio", "Gemini AI"],
       links: {
         live: "https://retain-ai-eight.vercel.app/"
+      }
+    },
+    {
+      name: "VeriDegree",
+      urlBar: "veri-degree.vercel.app",
+      previewImage: "",
+      summary:
+        "Decentralized academic credentials on Algorand: institutions mint non-transferable soulbound-style assets, students prove qualifications with zero-knowledge proofs, and verifiers get instant checks without exposing full transcripts.",
+      description:
+        "VeriDegree is framed as a protocol for academic trust—not a generic blockchain demo. Universities validate degree data and mint secure smart assets; students claim credentials and generate ZK-proofs for selective disclosure; recruiters verify via QR or hash in seconds. The stack emphasizes tamper resistance, privacy-preserving verification, and a gasless-style experience where institutions cover costs for a smoother Web2.5 UX.",
+      tags: ["Web3", "Algorand", "Zero-knowledge", "Credentials"],
+      stats: [
+        { label: "CREDENTIALS", value: "SBT-style", icon: "🎓" },
+        { label: "NETWORK", value: "Algorand", icon: "⛓️" },
+        { label: "PRIVACY", value: "ZK proofs", icon: "🔐" },
+        { label: "UX", value: "Gasless path", icon: "⚡" }
+      ],
+      tech: ["Algorand", "Smart assets / SBTs", "Zero-knowledge proofs", "React", "Node.js"],
+      links: {
+        live: "https://veri-degree.vercel.app/"
       }
     },
     {
@@ -179,6 +179,26 @@ export const portfolioData = {
       }
     },
     {
+      name: "LearnForge",
+      urlBar: "learnforge-wine.vercel.app",
+      previewImage: "",
+      summary:
+        "AI-powered educational application built for creating, managing, and taking interactive quizzes and flashcards generated from user-uploaded study materials.",
+      description:
+        "LearnForge acts as an automated tutor that solves the 'blank page problem' for students by instantly converting raw, messy study materials (PDFs, images, docs) into structured study sets. Built with Next.js and Supabase, it leverages OpenAI and Gemini to process documents, extract context, and generate highly interactive quizzes and flashcards, all wrapped in a polished Tailwind and Radix UI frontend.",
+      tags: ["AI", "EdTech", "Next.js", "Full Stack"],
+      stats: [
+        { label: "AI ENGINE", value: "OpenAI + Gemini", icon: "🧠" },
+        { label: "UI", value: "Radix UI", icon: "✨" },
+        { label: "DB & AUTH", value: "Supabase", icon: "🗄️" },
+        { label: "FRAMEWORK", value: "Next.js", icon: "▲" }
+      ],
+      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "OpenAI", "Gemini", "Radix UI"],
+      links: {
+        live: "https://learnforge-wine.vercel.app/"
+      }
+    },
+    {
       name: "Resilient Aid",
       urlBar: "resilient-aid.vercel.app",
       previewImage: "",
@@ -196,26 +216,6 @@ export const portfolioData = {
       tech: ["Polygon", "Solidity", "Next.js", "Web3.js"],
       links: {
         live: "https://resilient-aid.vercel.app/"
-      }
-    },
-    {
-      name: "VeriDegree",
-      urlBar: "veri-degree.vercel.app",
-      previewImage: "",
-      summary:
-        "Decentralized academic credentials on Algorand: institutions mint non-transferable soulbound-style assets, students prove qualifications with zero-knowledge proofs, and verifiers get instant checks without exposing full transcripts.",
-      description:
-        "VeriDegree is framed as a protocol for academic trust—not a generic blockchain demo. Universities validate degree data and mint secure smart assets; students claim credentials and generate ZK-proofs for selective disclosure; recruiters verify via QR or hash in seconds. The stack emphasizes tamper resistance, privacy-preserving verification, and a gasless-style experience where institutions cover costs for a smoother Web2.5 UX.",
-      tags: ["Web3", "Algorand", "Zero-knowledge", "Credentials"],
-      stats: [
-        { label: "CREDENTIALS", value: "SBT-style", icon: "🎓" },
-        { label: "NETWORK", value: "Algorand", icon: "⛓️" },
-        { label: "PRIVACY", value: "ZK proofs", icon: "🔐" },
-        { label: "UX", value: "Gasless path", icon: "⚡" }
-      ],
-      tech: ["Algorand", "Smart assets / SBTs", "Zero-knowledge proofs", "React", "Node.js"],
-      links: {
-        live: "https://veri-degree.vercel.app/"
       }
     },
     {
