@@ -119,6 +119,26 @@ export const portfolioData = {
   /** Projects with `links.live` show an embedded iframe; otherwise `previewImage` or the stat fallback. */
   projects: [
     {
+      name: "LearnForge",
+      urlBar: "learnforge-wine.vercel.app",
+      previewImage: "",
+      summary:
+        "AI-powered educational application built for creating, managing, and taking interactive quizzes and flashcards generated from user-uploaded study materials.",
+      description:
+        "LearnForge acts as an automated tutor that solves the 'blank page problem' for students by instantly converting raw, messy study materials (PDFs, images, docs) into structured study sets. Built with Next.js and Supabase, it leverages OpenAI and Gemini to process documents, extract context, and generate highly interactive quizzes and flashcards, all wrapped in a polished Tailwind and Radix UI frontend.",
+      tags: ["AI", "EdTech", "Next.js", "Full Stack"],
+      stats: [
+        { label: "AI ENGINE", value: "OpenAI + Gemini", icon: "🧠" },
+        { label: "UI", value: "Radix UI", icon: "✨" },
+        { label: "DB & AUTH", value: "Supabase", icon: "🗄️" },
+        { label: "FRAMEWORK", value: "Next.js", icon: "▲" }
+      ],
+      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "OpenAI", "Gemini", "Radix UI"],
+      links: {
+        live: "https://learnforge-wine.vercel.app/"
+      }
+    },
+    {
       name: "RETAIN AI",
       urlBar: "retain-ai-eight.vercel.app",
       previewImage: "",
