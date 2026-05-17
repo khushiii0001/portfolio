@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { motion } from 'motion/react';
 import {
   Github,
@@ -40,6 +40,53 @@ function BioParagraph({
         return <span key={i}>{s.text}</span>;
       })}
     </p>
+  );
+}
+
+function TypewriterRoles() {
+  const roles = [
+    "AI Engineer",
+    "Backend Engineer",
+    "Blockchain Developer",
+    "Full Stack Engineer"
+  ];
+  const [roleIndex, setRoleIndex] = useState(0);
+  const [text, setText] = useState("");
+  const [isDeleting, setIsDeleting] = useState(false);
+
+  useEffect(() => {
+    const currentRole = roles[roleIndex];
+    let timer: number;
+
+    if (isDeleting) {
+      if (text === "") {
+        setIsDeleting(false);
+        setRoleIndex((prev) => (prev + 1) % roles.length);
+      } else {
+        timer = window.setTimeout(() => {
+          setText(text.slice(0, -1));
+        }, 30); // delete speed
+      }
+    } else {
+      if (text === currentRole) {
+        timer = window.setTimeout(() => {
+          setIsDeleting(true);
+        }, 2000); // pause 2s
+      } else {
+        timer = window.setTimeout(() => {
+          setText(currentRole.slice(0, text.length + 1));
+        }, 80); // typing speed
+      }
+    }
+
+    return () => clearTimeout(timer);
+  }, [text, isDeleting, roleIndex]);
+
+  return (
+    <>
+      {text}
+      <span className="animate-pulse opacity-70">|</span>
+    </>
   );
 }
 
@@ -118,17 +165,19 @@ export function Hero() {
               transition={{ delay: 0.12, duration: 0.45 }}
               className="hero-title-glow mt-3 font-mono text-lg font-semibold tracking-wide sm:text-xl md:text-2xl"
             >
-              {portfolioData.basics.title}
+              <TypewriterRoles />
             </motion.h2>
 
-            <motion.p
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.18, duration: 0.45 }}
-              className="mt-3 text-sm text-slate-400 md:text-base"
-            >
-              {portfolioData.basics.tagline}
-            </motion.p>
+            {portfolioData.basics.tagline && (
+              <motion.p
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.18, duration: 0.45 }}
+                className="mt-3 text-sm text-slate-400 md:text-base"
+              >
+                {portfolioData.basics.tagline}
+              </motion.p>
+            )}
 
             <motion.div
               initial={{ opacity: 0, y: 14 }}

@@ -5,7 +5,7 @@ export const portfolioData = {
     name: "Sarthak Sharma",
     title: "AI Engineer",
     /** Short line under the glowing title (reference-style). */
-    tagline: "Enthusiastic builder shipping AI systems, full-stack apps, and on-chain products.",
+    tagline: "",
     email: "sarthak.dev67@gmail.com",
     phone: "9650306378",
     /** Square headshot in `public/` (served at site root). */
@@ -18,26 +18,17 @@ export const portfolioData = {
     },
     summary: "Architecting high-performance AI systems and scalable infrastructure. Specializing in multimodal LLMs, real-time data pipelines, and intelligent agents that solve complex engineering challenges at scale.",
     exploring: "Currently exploring: Agentic AI systems, Multimodal LLM optimizations, and high-frequency real-time data pipelines.",
-    stats: ["4 Roles", "6 Projects", "2+ Years"],
+    stats: ["4 Roles", "6 Projects", "In Production"],
     /** Two paragraphs; use `bold` / `accent` (cyan) on key phrases like the reference. */
     heroBio: [
       [
-        { text: "I build " },
-        { text: "full-stack and AI-driven software", bold: true },
-        {
-          text: "from multimodal content platforms (QALA) and real-time data systems to healthcare apps and "
-        },
-        { text: "Web3 protocols", bold: true },
-        { text: " on Polygon and Algorand." }
+        { text: "I build production systems — not demos.", bold: true }
       ],
       [
-        { text: "Focused on " },
-        { text: "performance, reliability, and clear system design", bold: true },
-        { text: "; recent work includes sub-second pipelines, 100+ concurrent API flows, and production deploys on " },
-        { text: "Vercel", accent: true },
-        { text: " and " },
-        { text: "AWS", accent: true },
-        { text: "." }
+        { text: "From agentic AI platforms handling 100+ concurrent LLM requests to decentralized protocols on Polygon and Algorand, I focus on performance, reliability, and system design that holds up under real load." }
+      ],
+      [
+        { text: "Currently exploring the intersection of AI and Web3 — where intelligent systems meet trustless infrastructure." }
       ]
     ] as HeroBioSegment[][]
   },
