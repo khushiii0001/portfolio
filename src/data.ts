@@ -2,113 +2,157 @@ type HeroBioSegment = { text: string; bold?: boolean; accent?: boolean };
 
 export const portfolioData = {
   basics: {
-    name: "Sarthak Sharma",
-    title: "AI Engineer",
+    name: "Khushi Sharma",
+    title: "Software Development Engineer",
     /** Short line under the glowing title (reference-style). */
     tagline: "",
-    email: "sarthak.dev67@gmail.com",
-    phone: "9650306378",
+    email: "work.khushix@gmail.com",
+    phone: "+91-9910178919",
     /** Square headshot in `public/` (served at site root). */
-    avatarSrc: "/profile.jpeg",
+    avatarSrc: "/photo.jpg",
     /** PDF or Drive link; empty hides the Resume button. */
-    resumeUrl: "/Sarthak_AI_Ml.pdf",
+    resumeUrl: "",
     links: {
-      github: "https://github.com/23f3004414",
-      linkedin: "https://www.linkedin.com/in/sarthak-sharma-3511731a7/"
+      github: "https://github.com/khushiii0001",
+      linkedin: "https://linkedin.com/in/khushi01"
     },
-    summary: "Architecting high-performance AI systems and scalable infrastructure. Specializing in multimodal LLMs, real-time data pipelines, and intelligent agents that solve complex engineering challenges at scale.",
-    exploring: "Currently exploring: Agentic AI systems, Multimodal LLM optimizations, and high-frequency real-time data pipelines.",
-    stats: ["4 Roles", "6 Projects", "In Production"],
+    summary: "Proven ability to architect and deliver end-to-end technical solutions, communicate complex systems to stakeholders, and rapidly prototype integrations under real-world constraints. Experienced in REST APIs, cloud infrastructure (AWS), LLMs, RAG pipelines, and full-stack development — with a track record of directly improving business metrics by up to 45%.",
+    exploring: "Currently exploring: Generative AI, RAG workflows, Tool Calling, and Distributed Backend Architectures.",
+    stats: ["2 Roles", "8 Projects", "SDE-1 @ Paisabazaar"],
     /** Two paragraphs; use `bold` / `accent` (cyan) on key phrases like the reference. */
     heroBio: [
       [
-        { text: "I build production systems — not demos.", bold: true }
+        { text: "Proven ability to architect and deliver end-to-end technical solutions.", bold: true }
       ],
       [
-        { text: "From agentic AI platforms handling 100+ concurrent LLM requests to decentralized protocols on Polygon and Algorand, I focus on performance, reliability, and system design that holds up under real load." }
+        { text: "Currently working as a " },
+        { text: "Software Development Engineer-1 at Paisabazaar", bold: true },
+        { text: " and previously an " },
+        { text: "SDE Intern at Amazon", bold: true },
+        { text: ", I focus on building high-performance backend systems, REST APIs, and robust cloud infrastructure (AWS)." }
       ],
       [
-        { text: "Currently exploring the intersection of AI and Web3 — where intelligent systems meet trustless infrastructure." }
+        { text: "Experienced in designing secure middleware layers (API Shield), real-time system monitoring, and implementing intelligent " },
+        { text: "agentic workflows, RAG pipelines, and tool calling", accent: true },
+        { text: "." }
       ]
     ] as HeroBioSegment[][]
   },
   aboutStats: [
-    { label: "OPEN SOURCE PRs", value: "10+", icon: "🚀" },
-    { label: "ENTERPRISE PROJECTS", value: "4+", icon: "💻" },
-    { label: "ACTIVE LISTINGS", value: "500+", icon: "👥" },
-    { label: "EVENTS/MIN", value: "10K+", icon: "⚡" }
+    { label: "BACKEND EFFICIENCY", value: "+45%", icon: "⚡" },
+    { label: "INTEGRATION TIME", value: "-40%", icon: "⏱️" },
+    { label: "PLATFORM SECURITY", value: "+60%", icon: "🛡️" },
+    { label: "CODEKAZE RANK", value: "Top 2.5%", icon: "🏆" }
   ],
   whatIDo: [
-    "Architect and deploy Multimodal LLM platforms using Gemini 2.0 Flash",
-    "Build real-time RAG agents with LangChain, FAISS, and vector databases",
-    "Engineer high-frequency data pipelines processing 10,000+ events/min",
-    "Develop secure Web3 protocols and smart contracts on Polygon",
-    "Optimize full-stack system architectures for sub-second latency"
+    "Architect and deliver scalable backend APIs and database integrations (MySQL, Cassandra, Redis)",
+    "Design and deploy secure middleware layers for authentication, rate limiting, and protection",
+    "Deploy real-time health monitoring systems via AWS CloudWatch with custom metrics and alarms",
+    "Build full-stack applications integrating modern UI with robust backend architectures",
+    "Implement agentic workflows, RAG pipelines, and prompt engineering solutions"
   ],
   skills: {
-    "GENERATIVE AI & AGENTS": ["LLMs / Gemini 2.0 Flash", "Agentic RAG / LangChain", "Vector DBs (FAISS)", "Prompt Eng. / Optimization", "Computer Vision / NLP"],
-    "FULL-STACK ENGINEERING": ["Node.js / Express", "Python / FastAPI", "React / Next.js", "TypeScript", "WebSockets / Real-time"],
-    "CLOUD & DEVOPS": ["AWS / GCP", "Docker / Containerization", "Git / CI/CD Pipelines", "PostgreSQL / MongoDB", "Redis / Data Pipelines"]
+    "GENERATIVE AI & AGENTS": ["LLMs / RAG Pipelines", "Vector Databases", "Prompt Engineering", "AI Agents / Tool Calling"],
+    "FULL-STACK ENGINEERING": ["Java / Spring Boot", "Golang / Python / C++", "MySQL / Cassandra / Redis", "MongoDB / Kafka / Node.js", "React.js / JavaScript / TypeScript"],
+    "CLOUD & DEVOPS": ["AWS CloudWatch / IAM / Services", "Docker / Containerization", "Git / CI/CD Pipelines"]
   },
   /** Icon grid uses Simple Icons CDN: https://simpleicons.org — `slug` must match their slug. */
   skillShowcase: {
     title: "My Skills",
     subtitle: "The bread and butter of my work",
     icons: [
-      { label: "TypeScript", slug: "typescript" },
-      { label: "JavaScript", slug: "javascript" },
+      { label: "C++", slug: "cplusplus" },
+      { label: "Java", slug: "openjdk" },
       { label: "Python", slug: "python" },
-      { label: "React", slug: "react" },
-      { label: "Next.js", slug: "nextdotjs" },
-      { label: "Node.js", slug: "nodedotjs" },
-      { label: "FastAPI", slug: "fastapi" },
+      { label: "Go", slug: "go" },
+      { label: "MySQL", slug: "mysql" },
+      { label: "Cassandra", slug: "apachecassandra" },
+      { label: "Redis", slug: "redis" },
       { label: "MongoDB", slug: "mongodb" },
-      { label: "PostgreSQL", slug: "postgresql" },
-      { label: "Firebase", slug: "firebase" },
-      { label: "Tailwind CSS", slug: "tailwindcss" },
-      { label: "HTML5", slug: "html5" },
-      { label: "CSS3", slug: "css3" },
-      { label: "Docker", slug: "docker" },
+      { label: "Apache Kafka", slug: "apachekafka" },
       { label: "AWS", slug: "amazonaws" },
+      { label: "React", slug: "react" },
+      { label: "JavaScript", slug: "javascript" },
+      { label: "TypeScript", slug: "typescript" },
+      { label: "Node.js", slug: "nodedotjs" },
+      { label: "Spring Boot", slug: "springboot" },
+      { label: "Docker", slug: "docker" },
       { label: "Git", slug: "git" },
-      { label: "GitHub", slug: "github" },
-      { label: "Solidity", slug: "solidity" },
-      { label: "Polygon", slug: "polygon" },
-      { label: "Algorand", slug: "algorand" },
-      { label: "Vercel", slug: "vercel" }
+      { label: "GitHub", slug: "github" }
     ]
   },
   experience: [
     {
-      company: "NCRTC",
-      role: "Software Engineer Intern",
-      duration: "2025 - 2026",
-      description: "Core Systems Optimization",
+      company: "Paisabazaar",
+      role: "Software Development Engineer-1",
+      duration: "June 2025 - Present",
+      description: "Scale & Backend Integration",
       highlights: [
-        "Achieved 2x performance improvement in core systems",
-        "Reduced manual processes by 60% through automation",
-        "Optimized data pipelines for large-scale operations"
+        "Architected and delivered scalable integration modules for onboarding lending partners (MySQL, Cassandra, Redis), reducing integration time by 40% and improving backend efficiency by 45%.",
+        "Built and presented personalized loan product dashboards with real-time analytics directly to business stakeholders, improving partner CTR by 25%.",
+        "Designed and deployed API Shield, a secure middleware layer for REST API authentication, rate limiting, and input validation, strengthening platform security by 60%."
       ],
-      impact: "Significantly improved core system performance and operational efficiency."
+      impact: "Reduced integration onboarding time by 40%, boosted backend efficiency by 45%, and enhanced platform security by 60%."
     },
     {
-      company: "FnF Co-Living",
-      role: "Full Stack Developer",
-      duration: "2025",
-      description: "Platform Development & Scaling",
+      company: "Amazon",
+      role: "Software Development Engineer Intern",
+      duration: "Jan 2025 - June 2025",
+      description: "Cloud Services & Monitoring",
       highlights: [
-        "Developed and managed a platform with 500+ active listings",
-        "Optimized database architecture resulting in 35% faster queries"
+        "Delivered a backend REST API for automating document uploads to AWS Alexandria, increasing document processing efficiency by 40%.",
+        "Deployed real-time system health monitoring via AWS CloudWatch (custom metrics, dashboards, alarms), expanding monitoring coverage by 50% for faster incident response.",
+        "Led collaborative WebLab A/B testing across engineering and ops teams, increasing shipping service coverage to 80% and reducing MTTR by 30 minutes."
       ],
-      impact: "Scaled platform capacity and improved database query performance by 35%."
+      impact: "Sped up document uploads by 40%, expanded monitoring coverage by 50%, and cut incident resolution MTTR by 30 minutes."
     }
   ],
   projectsSection: {
     title: "Featured Works",
-    subtitle: "Showcasing innovation and expertise across AI, full-stack, and Web3."
+    subtitle: "Showcasing innovation and expertise across AI and full-stack engineering."
   },
   /** Projects with `links.live` show an embedded iframe; otherwise `previewImage` or the stat fallback. */
   projects: [
+    {
+      name: "AI Knowledge Assistant",
+      urlBar: "github.com/khushiii0001/Dual-Mode-Agentic-RAG-Chatbot",
+      previewImage: "",
+      summary:
+        "End-to-end AI-powered knowledge assistant utilizing RAG, vector databases, and LLMs to provide context-aware answers from enterprise documents.",
+      description:
+        "Designed and built an intelligent agentic workflow with routing, tool calling, and semantic search. It dynamically retrieves information from corporate knowledge bases, drastically reducing hallucinations while delivering highly accurate, domain-specific responses.",
+      tags: ["AI", "RAG", "Vector DB", "LLM"],
+      stats: [
+        { label: "WORKFLOW", value: "Agentic", icon: "⚙️" },
+        { label: "SEARCH", value: "Semantic", icon: "🔍" },
+        { label: "DATABASE", value: "Vector DB", icon: "🗄️" },
+        { label: "ROUTING", value: "Intelligent", icon: "🔀" }
+      ],
+      tech: ["React.js", "Node.js", "RAG", "Vector Databases", "LLMs", "Tool Calling"],
+      links: {
+        code: "https://github.com/khushiii0001/Dual-Mode-Agentic-RAG-Chatbot"
+      }
+    },
+    {
+      name: "AI Stock Assistant",
+      urlBar: "github.com/khushiii0001/AI-Stock-Assistant",
+      previewImage: "",
+      summary:
+        "Intelligent investment assistant that interprets queries and dynamically retrieves stock prices, company fundamentals, and market trends.",
+      description:
+        "Implemented an agent-based architecture with automated tool selection and real-time data retrieval. Built a single natural language interface capable of conducting end-to-end stock analysis, trend monitoring, and market research.",
+      tags: ["AI Agent", "FinTech", "Data Retrieval", "LLM"],
+      stats: [
+        { label: "ARCH", value: "Agent-based", icon: "🧩" },
+        { label: "DATA", value: "Real-time", icon: "📈" },
+        { label: "TOOLS", value: "Auto-select", icon: "🔧" },
+        { label: "INTERFACE", value: "Natural Lang", icon: "💬" }
+      ],
+      tech: ["React.js", "Node.js", "AI Agent", "Tool Calling", "Financial APIs", "LLMs"],
+      links: {
+        code: "https://github.com/khushiii0001/AI-Stock-Assistant"
+      }
+    },
     {
       name: "RETAIN AI",
       urlBar: "retain-ai-eight.vercel.app",
@@ -127,26 +171,6 @@ export const portfolioData = {
       tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Twilio", "Gemini AI"],
       links: {
         live: "https://retain-ai-eight.vercel.app/"
-      }
-    },
-    {
-      name: "VeriDegree",
-      urlBar: "veri-degree.vercel.app",
-      previewImage: "",
-      summary:
-        "Decentralized academic credentials on Algorand: institutions mint non-transferable soulbound-style assets, students prove qualifications with zero-knowledge proofs, and verifiers get instant checks without exposing full transcripts.",
-      description:
-        "VeriDegree is framed as a protocol for academic trust—not a generic blockchain demo. Universities validate degree data and mint secure smart assets; students claim credentials and generate ZK-proofs for selective disclosure; recruiters verify via QR or hash in seconds. The stack emphasizes tamper resistance, privacy-preserving verification, and a gasless-style experience where institutions cover costs for a smoother Web2.5 UX.",
-      tags: ["Web3", "Algorand", "Zero-knowledge", "Credentials"],
-      stats: [
-        { label: "CREDENTIALS", value: "SBT-style", icon: "🎓" },
-        { label: "NETWORK", value: "Algorand", icon: "⛓️" },
-        { label: "PRIVACY", value: "ZK proofs", icon: "🔐" },
-        { label: "UX", value: "Gasless path", icon: "⚡" }
-      ],
-      tech: ["Algorand", "Smart assets / SBTs", "Zero-knowledge proofs", "React", "Node.js"],
-      links: {
-        live: "https://veri-degree.vercel.app/"
       }
     },
     {
@@ -187,26 +211,6 @@ export const portfolioData = {
       tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "OpenAI", "Gemini", "Radix UI"],
       links: {
         live: "https://learnforge-wine.vercel.app/"
-      }
-    },
-    {
-      name: "Resilient Aid",
-      urlBar: "resilient-aid.vercel.app",
-      previewImage: "",
-      summary:
-        "Decentralized aid distribution on Polygon: transparent fund flows, smart-contract validation, and fraud-resistant allocation (including voucher-style flows for weaker connectivity).",
-      description:
-        "Resilient Aid uses Solidity smart contracts and an integration layer to track and validate aid disbursements on-chain. The design targets security (e.g., double-spend prevention), reliability across transaction lifecycles, and operational transparency. Simulated and test flows demonstrated handling on the order of $50K+ in transaction volume while keeping integrity guarantees explicit in contract logic.",
-      tags: ["Web3", "Solidity", "Polygon", "Security"],
-      stats: [
-        { label: "VOLUME (SIM.)", value: "$50K+", icon: "💰" },
-        { label: "NETWORK", value: "Polygon", icon: "⛓️" },
-        { label: "FOCUS", value: "Anti-fraud", icon: "🔒" },
-        { label: "UI", value: "Next.js", icon: "▲" }
-      ],
-      tech: ["Polygon", "Solidity", "Next.js", "Web3.js"],
-      links: {
-        live: "https://resilient-aid.vercel.app/"
       }
     },
     {
@@ -272,54 +276,24 @@ export const portfolioData = {
   ],
   education: [
     {
-      institution: "Delhi Skill and Entrepreneurship University",
-      degree: "B.Tech — Computer Science",
-      duration: "2023 - 2027",
+      institution: "Netaji Subhash University of Technology, New Delhi",
+      degree: "B.Tech — Computer Science and Engineering",
+      duration: "2021 - 2025 (CGPA: 8.5)",
       icon: "🎓"
-    },
-    {
-      institution: "Indian Institute of Technology Madras",
-      degree: "BS — Data Science",
-      duration: "",
-      icon: "🎓"
-    },
-    {
-      institution: "Technical Community",
-      degree: "Vice President (50+ Members)",
-      duration: "Leadership",
-      icon: "👥"
-    },
-    {
-      institution: "National Hackathon",
-      degree: "Finalist",
-      duration: "Competition",
-      icon: "🏆"
-    },
-    {
-      institution: "Open Source",
-      degree: "10+ Merged PRs",
-      duration: "Contribution",
-      icon: "💻"
     }
   ],
   achievements: [
     {
-      title: "Community Leadership",
-      subtitle: "Vice President",
-      description: "Led a technical community of 50+ members, organizing events and fostering collaborative learning.",
-      icon: "👥"
-    },
-    {
-      title: "Hackathon Excellence",
-      subtitle: "National Finalist",
-      description: "Recognized as a finalist in a major national hackathon for building innovative technical solutions.",
+      title: "Competitive Programming",
+      subtitle: "CODEKAZE Rank",
+      description: "Achieved All India Rank (AIR) 2,472 at CODEKAZE among 100,000+ candidates.",
       icon: "🏆"
     },
     {
-      title: "Open Source Impact",
-      subtitle: "Active Contributor",
-      description: "Consistently contributing to open source projects with 10+ merged Pull Requests in major repositories.",
-      icon: "💻"
+      title: "Science Olympiad",
+      subtitle: "National Science Olympiad",
+      description: "Earned Silver Medal in the National Science Olympiad (NSO).",
+      icon: "🥈"
     }
   ]
 };

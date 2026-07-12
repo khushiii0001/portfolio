@@ -45,10 +45,10 @@ function BioParagraph({
 
 function TypewriterRoles() {
   const roles = [
-    "AI Engineer",
-    "Backend Engineer",
-    "Blockchain Developer",
-    "Full Stack Engineer"
+    "Software Development Engineer",
+    "Backend Developer",
+    "Cloud & Infrastructure",
+    "Full-Stack Developer"
   ];
   const [roleIndex, setRoleIndex] = useState(0);
   const [text, setText] = useState("");
