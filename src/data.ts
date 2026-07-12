@@ -255,7 +255,7 @@ export const portfolioData = {
     },
     {
       name: "HealthVerse",
-      urlBar: "github.com/23f3004414/HealthVerse",
+      urlBar: "github.com/khushiii0001/HealthVerse",
       previewImage: "",
       summary:
         "Healthcare web app for appointment booking and dashboards, combining FastAPI services with Firebase for real-time sync across clients.",
@@ -270,7 +270,7 @@ export const portfolioData = {
       ],
       tech: ["React.js", "FastAPI", "Firebase"],
       links: {
-        code: "https://github.com/23f3004414/HealthVerse"
+        code: "https://github.com/khushiii0001/HealthVerse"
       }
     }
   ],
